@@ -10,15 +10,42 @@ relativelty quick to implement once an appropriately sized dataset is built
 """
 
 from pathlib import Path
+import json
 
 script_dir = Path(__file__).parent
 file_path = script_dir / "dataset.txt"
 
 def addNewItem():
-    with open("dataset.txt", "w") as f:
-        name = input("enter the name of the cite you want to add : ").lower()
-        f.write(name.lower())
-        f.close()
+    site_name = input("Enter site name: ").lower()
 
+    tags_input = input(
+        "Enter tags separated by commas: "
+    ).lower()
 
-addNewItem()
+    tags = [tag.strip() for tag in tags_input.split(",")]
+
+    new_entry = {
+        "site": site_name,
+        "tags": tags
+    }
+
+    file_path = Path("dataset.json")
+
+    # Load existing data if present
+    if file_path.exists():
+        with open(file_path, "r") as f:
+            data = json.load(f)
+    else:
+        data = []
+
+    # Add new entry
+    data.append(new_entry)
+
+    # Save updated data
+    with open(file_path, "w") as f:
+        json.dump(data, f, indent=4)
+
+    print("Item added successfully.")
+
+while True:
+    addNewItem()

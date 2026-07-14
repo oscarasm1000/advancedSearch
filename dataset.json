@@ -1,0 +1,72 @@
+[
+    {
+        "site": "chatgpt",
+        "tags": [
+            "ai",
+            "llm",
+            "openai"
+        ]
+    },
+    {
+        "site": "claude",
+        "tags": [
+            "claude",
+            "ai",
+            "anthropic",
+            "llm"
+        ]
+    },
+    {
+        "site": "tntsports",
+        "tags": [
+            "tntsports",
+            "tntsports",
+            "tntsports",
+            "sport",
+            "football",
+            "ucl",
+            "ucl",
+            "pl",
+            "pl"
+        ]
+    },
+    {
+        "site": "amazon",
+        "tags": [
+            "shopping",
+            "amazon",
+            "amzn",
+            "store",
+            ""
+        ]
+    },
+    {
+        "site": "netflix",
+        "tags": [
+            "netflix",
+            "chill",
+            "movie",
+            "movies",
+            "ntflx",
+            "film",
+            "tv",
+            "show",
+            "tv"
+        ]
+    },
+    {
+        "site": "disney plus",
+        "tags": [
+            "disney+",
+            "disney+",
+            "film",
+            "movie",
+            "movies",
+            "dp",
+            "dp",
+            "tv",
+            "show",
+            "tv"
+        ]
+    }
+]
